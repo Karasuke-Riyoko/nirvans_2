@@ -1,0 +1,10 @@
+# Core runtime
+Flask>=3.0
+scikit-learn>=1.3
+numpy>=1.24
+pypdf>=4.0
+
+# Optional. Install only if you want the extra capability.
+#   sentence-transformers>=2.2 -> upgrade the semantic index to transformer embeddings
+#                                 (the platform runs fully without it)
+
